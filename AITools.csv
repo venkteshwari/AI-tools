@@ -1,0 +1,41 @@
+AI Name,Developer/Company,Release Year,AI Type,Main Use Case,Popularity Score (1-10),Estimated_Valuation_Billion_USD,Conutry
+ChatGPT,OpenAI,2022,Chatbot,Text Generation,10,85,USA
+Claude,Anthropic,2023,Chatbot,Text Generation,8.5,4.5,USA
+Gemini,Google DeepMind,2023,Chatbot,Text Generation,8.5,15,UK
+Copilot,Microsoft,2023,Coding Assistant,Code Completion,8,0,USA
+Midjourney,Midjourney,2022,Image Generator,Art Generation,9,1.5,USA
+DALL·E,OpenAI,2021,Image Generator,Art Generation,8.5,85,USA
+Stable Diffusion,Stability AI,2022,Image Generator,Art Generation,8,4,UK
+Bard (Old),Google,2023,Chatbot,Text Generation,7.5,15,USA
+DeepSeek,DeepSeek AI,2024,Chatbot,Text + Code Generation,7.5,0.1,CN
+LLaMA,Meta,2023,LLM,Research,7,10,USA
+Replika,"Luka, Inc.",2017,Chatbot,Companion,6.5,0.3,USA
+Character.AI,Character Technologies,2022,Chatbot,Roleplay & Companion,7.5,1.2,USA
+YouChat,You.com,2022,Chatbot,Search Assistant,6.5,0.1,USA
+Poe,Quora,2023,Chatbot Hub,Multi-AI Access,6,1,USA
+Pi,Inflection AI,2023,Chatbot,Emotional Support,6.5,1,USA
+Perplexity,Perplexity AI,2023,Chatbot,Search + QA,7,0.1,USA
+Runway ML,Runway,2021,Video Generator,Video Editing,7.5,1,USA
+Synthesia,Synthesia,2020,Video Generator,AI Avatars,7,1,UK
+HeyGen,HeyGen,2022,Video Generator,AI Avatars,6.5,0.1,USA
+Descript,Descript,2020,Audio & Video,Editing & Voice Clone,6.5,1,USA
+ElevenLabs,ElevenLabs,2022,Audio Generator,Voice Cloning,7.5,0.7,USA
+Murf AI,Murf,2021,Audio Generator,Voiceover,6.5,0.1,IN
+Leonardo.Ai,Leonardo AI,2023,Image Generator,Game Art,6.5,0.1,AU
+Caktus AI,Caktus,2023,Education,Homework Help,6,0.1,USA
+Elicit,OTTO AI,2022,Research Assistant,Literature Review,6,0.1,USA
+SciSpace,TypeSet,2022,Research Assistant,Scientific QA,6,0.1,IN
+Notion AI,Notion,2023,Productivity,Document Help,7,2,USA
+Jasper,Jasper AI,2021,Marketing,Copywriting,6.5,1.75,USA
+Copy.ai,Copy.ai,2021,Marketing,Copywriting,6,0.4,USA
+Quillbot,Quillbot,2017,Writing Assistant,Paraphrasing,7,0.3,USA
+GrammarlyGO,Grammarly,2023,Writing Assistant,Writing Help,7,1.35,Ukraine
+Tome,Tome,2022,Presentation Tool,AI Slides,6.5,0.1,USA
+Beautiful.ai,Beautiful.ai,2021,Presentation Tool,Smart Slides,6,0.1,USA
+Krea AI,Krea,2023,Image Generator,AI Design,6.5,0.1,Spain
+Pictory,Pictory,2021,Video Generator,Text-to-Video,6,0.1,USA
+Deep Nostalgia,MyHeritage,2021,Image Animator,Old Photo Animation,5.5,0.5,Israel
+Grok,xAI,2023,Chatbot,Text Generation,6.5,15,USA
+Tabnine,Codota,2020,Coding Assistant,Code Completion,6.5,0.1,Israel
+Blackbox AI,Blackbox AI,2022,Coding Assistant,Code Suggestion,6.5,0.1,USA
+Adept ACT-1,Adept AI,2023,Action Agent,UI Automation,6,0.1,USA
